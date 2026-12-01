@@ -1,0 +1,1287 @@
+[
+    {
+        "id": "cab957dd114e7d89",
+        "type": "tab",
+        "label": "i/o",
+        "disabled": false,
+        "info": ""
+    },
+    {
+        "id": "ea9f7db5c939c84c",
+        "type": "tab",
+        "label": "Indicator Control",
+        "disabled": false,
+        "info": ""
+    },
+    {
+        "id": "624ae8c3b0c62b1a",
+        "type": "tab",
+        "label": "Dashboard",
+        "disabled": false,
+        "info": ""
+    },
+    {
+        "id": "71effaf9.361214",
+        "type": "JsonWebToken_config",
+        "name": "raspiaqs2 secret",
+        "secret": "usurljfwfij26947b83g5zw02ard4huehusolgoszw7nwyuifsroxtlj3ms5o7l9ybx40jzxtkqxmhom2gn1sdy3lc6y4u94zbfw"
+    },
+    {
+        "id": "51590c4f4b76daa3",
+        "type": "mqtt-broker",
+        "name": "localhost",
+        "broker": "127.0.0.1",
+        "port": "1883",
+        "tls": "ec37fa7dab2c3367",
+        "clientid": "node_red_in",
+        "usetls": false,
+        "protocolVersion": "4",
+        "keepalive": "60",
+        "cleansession": true,
+        "birthTopic": "",
+        "birthQos": "0",
+        "birthPayload": "",
+        "birthMsg": {},
+        "closeTopic": "",
+        "closeQos": "0",
+        "closePayload": "",
+        "closeMsg": {},
+        "willTopic": "",
+        "willQos": "0",
+        "willPayload": "",
+        "willMsg": {},
+        "sessionExpiry": ""
+    },
+    {
+        "id": "ec37fa7dab2c3367",
+        "type": "tls-config",
+        "name": "localhost",
+        "cert": "",
+        "key": "",
+        "ca": "",
+        "certname": "",
+        "keyname": "",
+        "caname": "rootca.crt",
+        "servername": "",
+        "verifyservercert": false,
+        "alpnprotocol": ""
+    },
+    {
+        "id": "8aafc85274b8c117",
+        "type": "ui_base",
+        "theme": {
+            "name": "theme-light",
+            "lightTheme": {
+                "default": "#0094CE",
+                "baseColor": "#0094CE",
+                "baseFont": "-apple-system,BlinkMacSystemFont,Segoe UI,Roboto,Oxygen-Sans,Ubuntu,Cantarell,Helvetica Neue,sans-serif",
+                "edited": true,
+                "reset": false
+            },
+            "darkTheme": {
+                "default": "#097479",
+                "baseColor": "#097479",
+                "baseFont": "-apple-system,BlinkMacSystemFont,Segoe UI,Roboto,Oxygen-Sans,Ubuntu,Cantarell,Helvetica Neue,sans-serif",
+                "edited": false
+            },
+            "customTheme": {
+                "name": "Untitled Theme 1",
+                "default": "#4B7930",
+                "baseColor": "#4B7930",
+                "baseFont": "-apple-system,BlinkMacSystemFont,Segoe UI,Roboto,Oxygen-Sans,Ubuntu,Cantarell,Helvetica Neue,sans-serif"
+            },
+            "themeState": {
+                "base-color": {
+                    "default": "#0094CE",
+                    "value": "#0094CE",
+                    "edited": false
+                },
+                "page-titlebar-backgroundColor": {
+                    "value": "#0094CE",
+                    "edited": false
+                },
+                "page-backgroundColor": {
+                    "value": "#fafafa",
+                    "edited": false
+                },
+                "page-sidebar-backgroundColor": {
+                    "value": "#ffffff",
+                    "edited": false
+                },
+                "group-textColor": {
+                    "value": "#1bbfff",
+                    "edited": false
+                },
+                "group-borderColor": {
+                    "value": "#ffffff",
+                    "edited": false
+                },
+                "group-backgroundColor": {
+                    "value": "#ffffff",
+                    "edited": false
+                },
+                "widget-textColor": {
+                    "value": "#111111",
+                    "edited": false
+                },
+                "widget-backgroundColor": {
+                    "value": "#0094ce",
+                    "edited": false
+                },
+                "widget-borderColor": {
+                    "value": "#ffffff",
+                    "edited": false
+                },
+                "base-font": {
+                    "value": "-apple-system,BlinkMacSystemFont,Segoe UI,Roboto,Oxygen-Sans,Ubuntu,Cantarell,Helvetica Neue,sans-serif"
+                }
+            },
+            "angularTheme": {
+                "primary": "indigo",
+                "accents": "blue",
+                "warn": "red",
+                "background": "grey",
+                "palette": "light"
+            }
+        },
+        "site": {
+            "name": "raspiaqs2",
+            "hideToolbar": "false",
+            "allowSwipe": "false",
+            "lockMenu": "false",
+            "allowTempTheme": "true",
+            "dateFormat": "DD/MM/YYYY",
+            "sizes": {
+                "sx": 48,
+                "sy": 48,
+                "gx": 6,
+                "gy": 6,
+                "cx": 6,
+                "cy": 6,
+                "px": 0,
+                "py": 0
+            }
+        }
+    },
+    {
+        "id": "732e5470ba189b26",
+        "type": "ui_tab",
+        "name": "home",
+        "icon": "dashboard",
+        "order": 1,
+        "disabled": false,
+        "hidden": false
+    },
+    {
+        "id": "92492f267a2f06db",
+        "type": "ui_tab",
+        "name": "history",
+        "icon": "dashboard",
+        "disabled": false,
+        "hidden": false
+    },
+    {
+        "id": "6fe83a0e1a61ddae",
+        "type": "ui_group",
+        "name": "raspi air quality",
+        "tab": "732e5470ba189b26",
+        "order": 1,
+        "disp": true,
+        "width": "18",
+        "collapse": false
+    },
+    {
+        "id": "dd45b64ca9ed3fcd",
+        "type": "ui_group",
+        "name": "History",
+        "tab": "92492f267a2f06db",
+        "order": 2,
+        "disp": true,
+        "width": "6",
+        "collapse": false
+    },
+    {
+        "id": "e43639c946829265",
+        "type": "http in",
+        "z": "cab957dd114e7d89",
+        "name": "",
+        "url": "/data",
+        "method": "get",
+        "upload": false,
+        "swaggerDoc": "",
+        "x": 180,
+        "y": 440,
+        "wires": [
+            [
+                "cb5d72cb0185f23f"
+            ]
+        ]
+    },
+    {
+        "id": "722d8d63d285e25a",
+        "type": "http response",
+        "z": "cab957dd114e7d89",
+        "name": "",
+        "statusCode": "200",
+        "headers": {},
+        "x": 940,
+        "y": 380,
+        "wires": []
+    },
+    {
+        "id": "06e62df3ade02364",
+        "type": "debug",
+        "z": "cab957dd114e7d89",
+        "name": "",
+        "active": false,
+        "tosidebar": true,
+        "console": false,
+        "tostatus": false,
+        "complete": "true",
+        "targetType": "full",
+        "statusVal": "",
+        "statusType": "auto",
+        "x": 990,
+        "y": 440,
+        "wires": []
+    },
+    {
+        "id": "4b529119d4cc051c",
+        "type": "http response",
+        "z": "cab957dd114e7d89",
+        "name": "",
+        "statusCode": "401",
+        "headers": {},
+        "x": 940,
+        "y": 500,
+        "wires": []
+    },
+    {
+        "id": "059d2ef8b13d9ec6",
+        "type": "JsonWebToken",
+        "z": "cab957dd114e7d89",
+        "name": "raspiaqs2 jwt",
+        "tokenconfig": "71effaf9.361214",
+        "x": 540,
+        "y": 440,
+        "wires": [
+            [
+                "c78c8ace028018eb"
+            ]
+        ]
+    },
+    {
+        "id": "cb5d72cb0185f23f",
+        "type": "function",
+        "z": "cab957dd114e7d89",
+        "name": "",
+        "func": "msg.token = msg.req.headers.authorization.substr(7)\nreturn msg;",
+        "outputs": 1,
+        "noerr": 0,
+        "initialize": "",
+        "finalize": "",
+        "libs": [],
+        "x": 360,
+        "y": 440,
+        "wires": [
+            [
+                "059d2ef8b13d9ec6"
+            ]
+        ]
+    },
+    {
+        "id": "c78c8ace028018eb",
+        "type": "function",
+        "z": "cab957dd114e7d89",
+        "name": "",
+        "func": "let success = msg\nlet fail = null\n//TODO: what to check for? \nif('error' in msg){\n    success = null\n    fail = msg\n} else {\n    msg.payload = global.get('all_data')\n}\nreturn [success, fail];",
+        "outputs": 2,
+        "noerr": 0,
+        "initialize": "",
+        "finalize": "",
+        "libs": [],
+        "x": 720,
+        "y": 440,
+        "wires": [
+            [
+                "722d8d63d285e25a",
+                "06e62df3ade02364"
+            ],
+            [
+                "4b529119d4cc051c"
+            ]
+        ]
+    },
+    {
+        "id": "615ad63b5c98263c",
+        "type": "mqtt in",
+        "z": "cab957dd114e7d89",
+        "name": "",
+        "topic": "raspiaqs2/data/#",
+        "qos": "0",
+        "datatype": "json",
+        "broker": "51590c4f4b76daa3",
+        "nl": false,
+        "rap": true,
+        "rh": 0,
+        "x": 240,
+        "y": 200,
+        "wires": [
+            [
+                "4636c24416c55ee8",
+                "8014c044e8f42920"
+            ]
+        ]
+    },
+    {
+        "id": "8014c044e8f42920",
+        "type": "debug",
+        "z": "cab957dd114e7d89",
+        "name": "",
+        "active": false,
+        "tosidebar": true,
+        "console": false,
+        "tostatus": false,
+        "complete": "true",
+        "targetType": "full",
+        "statusVal": "",
+        "statusType": "auto",
+        "x": 890,
+        "y": 200,
+        "wires": []
+    },
+    {
+        "id": "4636c24416c55ee8",
+        "type": "function",
+        "z": "cab957dd114e7d89",
+        "name": "log all data",
+        "func": "let all_data = global.get('all_data')\n try{\n    for( let _d in msg.payload){\n        //replace space with _ in _d\n        all_data[_d] = msg.payload[_d]\n    }\n    global.set('all_data', all_data)\n} catch(e) {\n    node.debug(JSON.stringify(msg))\n}\nreturn msg;",
+        "outputs": 1,
+        "noerr": 0,
+        "initialize": "// Code added here will be run once\n// whenever the node is started.\nglobal.set('all_data', {})",
+        "finalize": "",
+        "libs": [],
+        "x": 590,
+        "y": 260,
+        "wires": [
+            [
+                "8014c044e8f42920"
+            ]
+        ]
+    },
+    {
+        "id": "237aec6bd822e7bd",
+        "type": "inject",
+        "z": "ea9f7db5c939c84c",
+        "name": "",
+        "props": [
+            {
+                "p": "payload"
+            },
+            {
+                "p": "topic",
+                "vt": "str"
+            }
+        ],
+        "repeat": "2",
+        "crontab": "",
+        "once": false,
+        "onceDelay": 0.1,
+        "topic": "",
+        "payloadType": "date",
+        "x": 130,
+        "y": 280,
+        "wires": [
+            [
+                "80d1ad3252fea143"
+            ]
+        ]
+    },
+    {
+        "id": "80d1ad3252fea143",
+        "type": "function",
+        "z": "ea9f7db5c939c84c",
+        "name": "set  Indicator ",
+        "func": "//O is gas mode ,, 1 pm2\nlet mode = global.get('mode')\nlet count = global.get('count')\nconst _data = global.get('all_data')\nif(isNaN(count)){\n    count = 0\n}\nif(mode === undefined){\n    global.set('mode', 0)\n    global.set('count', 10)\n    mode = 0\n}\nif(count <= 0 ){\n    if(mode === 0){\n       global.set('mode', 1)\n       mode = 1\n    } else {\n       global.set('mode', 0)\n       mode = 0\n    }\n    global.set('count', 10)\n    count = 10\n} else {\n    count--\n    global.set('count', count)\n} \n\nif(mode === 0){\n    let iaq = global.get('eco2_avg')\n    if(isNaN(iaq)){\n        iaq = 0\n        global.set('eco2_avg', 0)\n    }\n    if(iaq < 1000){\n        msg.payload = \"Green\"\n    } else if(iaq < 1500){\n        msg.payload = \"Yellow\"\n    } else if(iaq < 2000){\n        msg.payload = \"Orange\"\n    } else if(iaq < 3000){\n        msg.payload = \"Red\"\n    } else if(iaq < 5000){\n        msg.payload = \"Purple\"\n    } else {\n        msg.payload = \"Maroon\"\n    }\n}\n\n\nif(mode === 1){\n    let iaq = global.get('pm2_avg')\n    if(iaq < 12){\n        msg.payload = \"Green\"\n    } else if(iaq < 35){\n        msg.payload = \"Yellow\"\n    } else if(iaq < 55){\n        msg.payload = \"Orange\"\n    } else if(iaq < 150){\n        msg.payload = \"Red\"\n    }  else if(iaq < 250){\n        msg.payload = \"Purple\"\n    }  else {\n        msg.payload = \"Maroon\"\n    }\n    if(count % 2 === 0){\n        msg.payload = \"0,0,0\"\n    }\n}\n\nreturn msg;\n",
+        "outputs": 1,
+        "noerr": 0,
+        "initialize": "// Code added here will be run once\n// whenever the node is started.\nglobal.set('eco2_avg', [])\nglobal.set('pm2_avg', [])",
+        "finalize": "",
+        "libs": [],
+        "x": 390,
+        "y": 280,
+        "wires": [
+            [
+                "6174a38c50ffc281"
+            ]
+        ]
+    },
+    {
+        "id": "9dc7c2ddf1bb13bb",
+        "type": "ui_gauge",
+        "z": "624ae8c3b0c62b1a",
+        "name": "",
+        "group": "6fe83a0e1a61ddae",
+        "order": 6,
+        "width": "6",
+        "height": "6",
+        "gtype": "gage",
+        "title": "temperature",
+        "label": "°F",
+        "format": "{{msg.payload.temperature  | number:0}}",
+        "min": "32",
+        "max": "110",
+        "colors": [
+            "#e6e600",
+            "#00b500",
+            "#ca3838"
+        ],
+        "seg1": "68",
+        "seg2": "80",
+        "x": 550,
+        "y": 400,
+        "wires": []
+    },
+    {
+        "id": "d7dcec39cc23ead0",
+        "type": "function",
+        "z": "624ae8c3b0c62b1a",
+        "name": "",
+        "func": "let data = {}\nlet _data = global.get('all_data')\ndata.temperature = _data.bme680.temperature * 9/5 + 32\ndata.humidity = _data.bme680.humidity\ndata.pressure = _data.bme680.pressure\ndata.gas = _data.bme680.gas\ndata.pm2 = _data.pmsa003i['pm25 env']\ndata.pm2_avg = global.get('pm2_avg')\ndata.eco2 = _data.bme680.eco2\ndata.eco2_avg = global.get('eco2_avg')\nmsg.payload = data \nreturn msg",
+        "outputs": 1,
+        "noerr": 0,
+        "initialize": "",
+        "finalize": "",
+        "libs": [],
+        "x": 160,
+        "y": 340,
+        "wires": [
+            [
+                "9dc7c2ddf1bb13bb",
+                "36889c91127d1f55",
+                "cf0185f7ec6a9cca",
+                "88de7c9cbc8975ee",
+                "ec700544f5aa601c",
+                "9efb070d3ed82ed0",
+                "ad704e4491731269",
+                "24c7f230d5087b94",
+                "19c524f3ada6b5a9",
+                "8850a344c79df4c9"
+            ]
+        ]
+    },
+    {
+        "id": "11a1c3f92aa7130f",
+        "type": "inject",
+        "z": "624ae8c3b0c62b1a",
+        "name": "",
+        "props": [
+            {
+                "p": "payload"
+            },
+            {
+                "p": "topic",
+                "vt": "str"
+            }
+        ],
+        "repeat": "5",
+        "crontab": "",
+        "once": false,
+        "onceDelay": 0.1,
+        "topic": "",
+        "payloadType": "date",
+        "x": 150,
+        "y": 160,
+        "wires": [
+            [
+                "d7dcec39cc23ead0"
+            ]
+        ]
+    },
+    {
+        "id": "36889c91127d1f55",
+        "type": "debug",
+        "z": "624ae8c3b0c62b1a",
+        "name": "",
+        "active": false,
+        "tosidebar": true,
+        "console": false,
+        "tostatus": false,
+        "complete": "payload",
+        "targetType": "msg",
+        "statusVal": "",
+        "statusType": "auto",
+        "x": 730,
+        "y": 340,
+        "wires": []
+    },
+    {
+        "id": "cf0185f7ec6a9cca",
+        "type": "ui_gauge",
+        "z": "624ae8c3b0c62b1a",
+        "name": "",
+        "group": "6fe83a0e1a61ddae",
+        "order": 7,
+        "width": "6",
+        "height": "6",
+        "gtype": "gage",
+        "title": "humidity",
+        "label": "%",
+        "format": "{{msg.payload.humidity  | number:0}}",
+        "min": 0,
+        "max": "100",
+        "colors": [
+            "#e6e600",
+            "#00b500",
+            "#e6e600"
+        ],
+        "seg1": "30",
+        "seg2": "50",
+        "x": 560,
+        "y": 460,
+        "wires": []
+    },
+    {
+        "id": "88de7c9cbc8975ee",
+        "type": "ui_gauge",
+        "z": "624ae8c3b0c62b1a",
+        "name": "",
+        "group": "6fe83a0e1a61ddae",
+        "order": 8,
+        "width": "6",
+        "height": "6",
+        "gtype": "gage",
+        "title": "pressure",
+        "label": "millbars",
+        "format": "{{msg.payload.pressure  | number:0}}",
+        "min": "900",
+        "max": "1100",
+        "colors": [
+            "#e6e600",
+            "#00b500",
+            "#ca3838"
+        ],
+        "seg1": "1010",
+        "seg2": "1050",
+        "x": 560,
+        "y": 520,
+        "wires": []
+    },
+    {
+        "id": "ec700544f5aa601c",
+        "type": "ui_gauge",
+        "z": "624ae8c3b0c62b1a",
+        "name": "",
+        "group": "6fe83a0e1a61ddae",
+        "order": 3,
+        "width": "6",
+        "height": "6",
+        "gtype": "donut",
+        "title": "gas",
+        "label": "",
+        "format": "{{msg.payload.gas  | number:0}}",
+        "min": "100000",
+        "max": "450000",
+        "colors": [
+            "#00b500",
+            "#00b500",
+            "#00b500"
+        ],
+        "seg1": "",
+        "seg2": "",
+        "x": 550,
+        "y": 580,
+        "wires": []
+    },
+    {
+        "id": "9efb070d3ed82ed0",
+        "type": "ui_gauge",
+        "z": "624ae8c3b0c62b1a",
+        "name": "",
+        "group": "6fe83a0e1a61ddae",
+        "order": 4,
+        "width": "6",
+        "height": "6",
+        "gtype": "gage",
+        "title": "pm2",
+        "label": "µg/m³",
+        "format": "{{msg.payload.pm2}}",
+        "min": 0,
+        "max": "60",
+        "colors": [
+            "#00b500",
+            "#e6e600",
+            "#ca3838"
+        ],
+        "seg1": "",
+        "seg2": "",
+        "x": 570,
+        "y": 100,
+        "wires": []
+    },
+    {
+        "id": "ad704e4491731269",
+        "type": "ui_gauge",
+        "z": "624ae8c3b0c62b1a",
+        "name": "",
+        "group": "6fe83a0e1a61ddae",
+        "order": 5,
+        "width": "6",
+        "height": "6",
+        "gtype": "gage",
+        "title": "pm2 avg",
+        "label": "µg/m³",
+        "format": "{{msg.payload.pm2_avg | number:0}}",
+        "min": 0,
+        "max": "60",
+        "colors": [
+            "#00b500",
+            "#e6e600",
+            "#ca3838"
+        ],
+        "seg1": "",
+        "seg2": "",
+        "x": 580,
+        "y": 160,
+        "wires": []
+    },
+    {
+        "id": "24c7f230d5087b94",
+        "type": "ui_gauge",
+        "z": "624ae8c3b0c62b1a",
+        "name": "",
+        "group": "6fe83a0e1a61ddae",
+        "order": 1,
+        "width": "6",
+        "height": "6",
+        "gtype": "gage",
+        "title": "eco2",
+        "label": "",
+        "format": "{{msg.payload.eco2}}",
+        "min": "400",
+        "max": "3000",
+        "colors": [
+            "#00b500",
+            "#e6e600",
+            "#ca3838"
+        ],
+        "seg1": "1000",
+        "seg2": "",
+        "x": 570,
+        "y": 220,
+        "wires": []
+    },
+    {
+        "id": "c3770ab53799f622",
+        "type": "ui_chart",
+        "z": "624ae8c3b0c62b1a",
+        "name": "eco2 history",
+        "group": "dd45b64ca9ed3fcd",
+        "order": 0,
+        "width": "0",
+        "height": "0",
+        "label": "eco2",
+        "chartType": "line",
+        "legend": "false",
+        "xformat": "HH:mm:ss",
+        "interpolate": "linear",
+        "nodata": "",
+        "dot": false,
+        "ymin": "400",
+        "ymax": "3000",
+        "removeOlder": 1,
+        "removeOlderPoints": "",
+        "removeOlderUnit": "86400",
+        "cutout": 0,
+        "useOneColor": false,
+        "useUTC": false,
+        "colors": [
+            "#1f77b4",
+            "#aec7e8",
+            "#ff7f0e",
+            "#2ca02c",
+            "#98df8a",
+            "#d62728",
+            "#ff9896",
+            "#9467bd",
+            "#c5b0d5"
+        ],
+        "outputs": 1,
+        "useDifferentColor": false,
+        "x": 830,
+        "y": 560,
+        "wires": [
+            []
+        ]
+    },
+    {
+        "id": "19c524f3ada6b5a9",
+        "type": "function",
+        "z": "624ae8c3b0c62b1a",
+        "name": "",
+        "func": "let pm2 = null\nlet iaq = null\nlet gas = null\n\nif('eco2' in msg.payload){\n    iaq = {topic:\"eco2\", payload:msg.payload.eco2}\n}\nif('pm2' in msg.payload){\n    pm2 = {topic:\"pm2\", payload:msg.payload.pm2}\n}\nif('gas' in msg.payload){\n    gas = {topic:\"gas\", payload:msg.payload.gas}\n}\n\nreturn [iaq, pm2, gas];",
+        "outputs": 3,
+        "noerr": 0,
+        "initialize": "",
+        "finalize": "",
+        "libs": [],
+        "x": 560,
+        "y": 660,
+        "wires": [
+            [
+                "c3770ab53799f622"
+            ],
+            [
+                "97c91a2cf55d66ae"
+            ],
+            [
+                "f0809aac5d4a7dc5"
+            ]
+        ]
+    },
+    {
+        "id": "97c91a2cf55d66ae",
+        "type": "ui_chart",
+        "z": "624ae8c3b0c62b1a",
+        "name": "pm2 history",
+        "group": "dd45b64ca9ed3fcd",
+        "order": 1,
+        "width": 0,
+        "height": 0,
+        "label": "pm2",
+        "chartType": "line",
+        "legend": "false",
+        "xformat": "HH:mm:ss",
+        "interpolate": "linear",
+        "nodata": "",
+        "dot": false,
+        "ymin": "0",
+        "ymax": "60",
+        "removeOlder": 1,
+        "removeOlderPoints": "",
+        "removeOlderUnit": "86400",
+        "cutout": 0,
+        "useOneColor": false,
+        "useUTC": false,
+        "colors": [
+            "#1f77b4",
+            "#aec7e8",
+            "#ff7f0e",
+            "#2ca02c",
+            "#98df8a",
+            "#d62728",
+            "#ff9896",
+            "#9467bd",
+            "#c5b0d5"
+        ],
+        "outputs": 1,
+        "useDifferentColor": false,
+        "x": 830,
+        "y": 660,
+        "wires": [
+            []
+        ]
+    },
+    {
+        "id": "f0809aac5d4a7dc5",
+        "type": "ui_chart",
+        "z": "624ae8c3b0c62b1a",
+        "name": "gas history",
+        "group": "dd45b64ca9ed3fcd",
+        "order": 11,
+        "width": 0,
+        "height": 0,
+        "label": "gas",
+        "chartType": "line",
+        "legend": "false",
+        "xformat": "HH:mm:ss",
+        "interpolate": "linear",
+        "nodata": "",
+        "dot": false,
+        "ymin": "100000",
+        "ymax": "450000",
+        "removeOlder": 1,
+        "removeOlderPoints": "",
+        "removeOlderUnit": "86400",
+        "cutout": 0,
+        "useOneColor": false,
+        "useUTC": false,
+        "colors": [
+            "#1f77b4",
+            "#aec7e8",
+            "#ff7f0e",
+            "#2ca02c",
+            "#98df8a",
+            "#d62728",
+            "#ff9896",
+            "#9467bd",
+            "#c5b0d5"
+        ],
+        "outputs": 1,
+        "useDifferentColor": false,
+        "x": 830,
+        "y": 760,
+        "wires": [
+            []
+        ]
+    },
+    {
+        "id": "6174a38c50ffc281",
+        "type": "rpi-neopixels",
+        "z": "ea9f7db5c939c84c",
+        "name": "",
+        "gpio": "18",
+        "pixels": "1",
+        "bgnd": "red",
+        "fgnd": "green",
+        "wipe": "40",
+        "mode": "pixels",
+        "rgb": "rgb",
+        "brightness": "50",
+        "gamma": true,
+        "x": 970,
+        "y": 460,
+        "wires": []
+    },
+    {
+        "id": "6f1353b9f6def0aa",
+        "type": "function",
+        "z": "ea9f7db5c939c84c",
+        "name": "set payload",
+        "func": "msg.brightness = msg.payload.veml7700.light\nmsg.payload = ''\nreturn msg;",
+        "outputs": 1,
+        "noerr": 0,
+        "initialize": "",
+        "finalize": "",
+        "libs": [],
+        "x": 750,
+        "y": 720,
+        "wires": [
+            [
+                "6174a38c50ffc281"
+            ]
+        ]
+    },
+    {
+        "id": "b44a0bb2bca92ec6",
+        "type": "range",
+        "z": "ea9f7db5c939c84c",
+        "minin": "0",
+        "maxin": "22000",
+        "minout": "70",
+        "maxout": "300",
+        "action": "roll",
+        "round": true,
+        "property": "payload.veml7700.light",
+        "name": "scale to indicator range",
+        "x": 430,
+        "y": 720,
+        "wires": [
+            [
+                "6f1353b9f6def0aa"
+            ]
+        ]
+    },
+    {
+        "id": "df39c36a328906f0",
+        "type": "mqtt in",
+        "z": "ea9f7db5c939c84c",
+        "name": "veml7700 light",
+        "topic": "raspiaqs2/data/veml7700",
+        "qos": "2",
+        "datatype": "json",
+        "broker": "51590c4f4b76daa3",
+        "nl": false,
+        "rap": true,
+        "rh": 0,
+        "x": 140,
+        "y": 720,
+        "wires": [
+            [
+                "b44a0bb2bca92ec6"
+            ]
+        ]
+    },
+    {
+        "id": "3781ecbcc2c0ac1f",
+        "type": "inject",
+        "z": "ea9f7db5c939c84c",
+        "name": "",
+        "props": [
+            {
+                "p": "payload"
+            },
+            {
+                "p": "topic",
+                "vt": "str"
+            }
+        ],
+        "repeat": "",
+        "crontab": "",
+        "once": false,
+        "onceDelay": 0.1,
+        "topic": "",
+        "payload": "Green",
+        "payloadType": "str",
+        "x": 190,
+        "y": 360,
+        "wires": [
+            [
+                "6174a38c50ffc281"
+            ]
+        ]
+    },
+    {
+        "id": "78f844c1318c3b6e",
+        "type": "inject",
+        "z": "ea9f7db5c939c84c",
+        "name": "",
+        "props": [
+            {
+                "p": "payload"
+            },
+            {
+                "p": "topic",
+                "vt": "str"
+            }
+        ],
+        "repeat": "",
+        "crontab": "",
+        "once": false,
+        "onceDelay": 0.1,
+        "topic": "",
+        "payload": "Yellow",
+        "payloadType": "str",
+        "x": 190,
+        "y": 420,
+        "wires": [
+            [
+                "6174a38c50ffc281"
+            ]
+        ]
+    },
+    {
+        "id": "2eca92ebf7d1237e",
+        "type": "inject",
+        "z": "ea9f7db5c939c84c",
+        "name": "",
+        "props": [
+            {
+                "p": "payload"
+            },
+            {
+                "p": "topic",
+                "vt": "str"
+            }
+        ],
+        "repeat": "",
+        "crontab": "",
+        "once": false,
+        "onceDelay": 0.1,
+        "topic": "",
+        "payload": "Orange",
+        "payloadType": "str",
+        "x": 190,
+        "y": 480,
+        "wires": [
+            [
+                "6174a38c50ffc281"
+            ]
+        ]
+    },
+    {
+        "id": "ef1e178aa73cce0e",
+        "type": "inject",
+        "z": "ea9f7db5c939c84c",
+        "name": "",
+        "props": [
+            {
+                "p": "payload"
+            },
+            {
+                "p": "topic",
+                "vt": "str"
+            }
+        ],
+        "repeat": "",
+        "crontab": "",
+        "once": false,
+        "onceDelay": 0.1,
+        "topic": "",
+        "payload": "Red",
+        "payloadType": "str",
+        "x": 190,
+        "y": 540,
+        "wires": [
+            [
+                "6174a38c50ffc281"
+            ]
+        ]
+    },
+    {
+        "id": "2379a12e78bc747b",
+        "type": "inject",
+        "z": "ea9f7db5c939c84c",
+        "name": "",
+        "props": [
+            {
+                "p": "payload"
+            },
+            {
+                "p": "topic",
+                "vt": "str"
+            }
+        ],
+        "repeat": "",
+        "crontab": "",
+        "once": false,
+        "onceDelay": 0.1,
+        "topic": "",
+        "payload": "Maroon",
+        "payloadType": "str",
+        "x": 190,
+        "y": 660,
+        "wires": [
+            [
+                "6174a38c50ffc281"
+            ]
+        ]
+    },
+    {
+        "id": "46b116a74f5c37bb",
+        "type": "inject",
+        "z": "ea9f7db5c939c84c",
+        "name": "",
+        "props": [
+            {
+                "p": "payload"
+            },
+            {
+                "p": "topic",
+                "vt": "str"
+            }
+        ],
+        "repeat": "",
+        "crontab": "",
+        "once": false,
+        "onceDelay": 0.1,
+        "topic": "",
+        "payload": "Purple",
+        "payloadType": "str",
+        "x": 190,
+        "y": 600,
+        "wires": [
+            [
+                "6174a38c50ffc281"
+            ]
+        ]
+    },
+    {
+        "id": "9b585ecff5f15c89",
+        "type": "catch",
+        "z": "cab957dd114e7d89",
+        "name": "",
+        "scope": null,
+        "uncaught": true,
+        "x": 580,
+        "y": 140,
+        "wires": [
+            [
+                "8014c044e8f42920"
+            ]
+        ]
+    },
+    {
+        "id": "4e0e64aa4b6efe0b",
+        "type": "mqtt in",
+        "z": "ea9f7db5c939c84c",
+        "name": "bme680",
+        "topic": "raspiaqs2/data/bme680",
+        "qos": "0",
+        "datatype": "json",
+        "broker": "51590c4f4b76daa3",
+        "nl": false,
+        "rap": true,
+        "rh": 0,
+        "x": 120,
+        "y": 140,
+        "wires": [
+            [
+                "f555a6c665f54a4d"
+            ]
+        ]
+    },
+    {
+        "id": "f555a6c665f54a4d",
+        "type": "function",
+        "z": "ea9f7db5c939c84c",
+        "name": "calc eco2 avg",
+        "func": "let _data = global.get('eco2_data')\n\n\n_data.push(msg.payload.bme680.eco2)\nif(_data.length > 10){\n    _data.shift()\n}\nglobal.set('eco2_data', _data)\nlet sum = _data.reduce((a, b) => a + b, 0)\nglobal.set('eco2_avg', Math.round( sum / _data.length))\nreturn msg;",
+        "outputs": 1,
+        "noerr": 0,
+        "initialize": "// Code added here will be run once\n// whenever the node is started.\nglobal.set('eco2_data', [])\nglobal.set('eco2_avg', 400)",
+        "finalize": "",
+        "libs": [],
+        "x": 380,
+        "y": 140,
+        "wires": [
+            [
+                "097a5fdc60ee8af8"
+            ]
+        ]
+    },
+    {
+        "id": "9deb365f020193b3",
+        "type": "mqtt in",
+        "z": "ea9f7db5c939c84c",
+        "name": "pmsa003i",
+        "topic": "raspiaqs2/data/pmsa003i",
+        "qos": "0",
+        "datatype": "json",
+        "broker": "51590c4f4b76daa3",
+        "nl": false,
+        "rap": true,
+        "rh": 0,
+        "x": 120,
+        "y": 220,
+        "wires": [
+            [
+                "1891ab888466ed92"
+            ]
+        ]
+    },
+    {
+        "id": "1891ab888466ed92",
+        "type": "function",
+        "z": "ea9f7db5c939c84c",
+        "name": "calc pm2 avg",
+        "func": "let pm2_data = global.get('pm2_data')\nlet sample = msg.payload.pmsa003i['pm25 env']\nif(sample !== undefined){\n    pm2_data.push(msg.payload.pmsa003i['pm25 env'])\n    if(pm2_data.length > 60){\n        pm2_data.shift()\n    }\n    global.set('pm2_data', pm2_data)\n    let sum = pm2_data.reduce((a, b) => a + b, 0)\n    global.set('pm2_avg', Math.round(sum / pm2_data.length))\n}\nreturn msg;",
+        "outputs": 1,
+        "noerr": 0,
+        "initialize": "// Code added here will be run once\n// whenever the node is started.\nglobal.set('pm2_data', [])\nglobal.set('pm2_avg', 0)\n",
+        "finalize": "",
+        "libs": [],
+        "x": 380,
+        "y": 220,
+        "wires": [
+            [
+                "097a5fdc60ee8af8"
+            ]
+        ]
+    },
+    {
+        "id": "097a5fdc60ee8af8",
+        "type": "debug",
+        "z": "ea9f7db5c939c84c",
+        "name": "",
+        "active": false,
+        "tosidebar": true,
+        "console": false,
+        "tostatus": false,
+        "complete": "payload",
+        "targetType": "msg",
+        "statusVal": "",
+        "statusType": "auto",
+        "x": 730,
+        "y": 180,
+        "wires": []
+    },
+    {
+        "id": "8850a344c79df4c9",
+        "type": "ui_gauge",
+        "z": "624ae8c3b0c62b1a",
+        "name": "",
+        "group": "6fe83a0e1a61ddae",
+        "order": 5,
+        "width": "6",
+        "height": "6",
+        "gtype": "gage",
+        "title": "eco2 avg",
+        "label": "ppm",
+        "format": "{{msg.payload.eco2_avg | number:0}}",
+        "min": "400",
+        "max": "3000",
+        "colors": [
+            "#00b500",
+            "#e6e600",
+            "#ca3838"
+        ],
+        "seg1": "1000",
+        "seg2": "",
+        "x": 580,
+        "y": 280,
+        "wires": []
+    },
+    {
+        "id": "92db80d95a47c26c",
+        "type": "inject",
+        "z": "ea9f7db5c939c84c",
+        "name": "",
+        "props": [
+            {
+                "p": "payload"
+            },
+            {
+                "p": "topic",
+                "vt": "str"
+            }
+        ],
+        "repeat": "",
+        "crontab": "",
+        "once": false,
+        "onceDelay": 0.1,
+        "topic": "",
+        "payload": "10",
+        "payloadType": "num",
+        "x": 130,
+        "y": 860,
+        "wires": [
+            [
+                "f286f0483c254a9f"
+            ]
+        ]
+    },
+    {
+        "id": "f286f0483c254a9f",
+        "type": "rpi-gpio out",
+        "z": "ea9f7db5c939c84c",
+        "name": "alert buzzer",
+        "pin": "36",
+        "set": "",
+        "level": "0",
+        "freq": "1",
+        "out": "pwm",
+        "x": 400,
+        "y": 860,
+        "wires": []
+    },
+    {
+        "id": "3c06f99743b57959",
+        "type": "inject",
+        "z": "ea9f7db5c939c84c",
+        "name": "",
+        "props": [
+            {
+                "p": "payload"
+            },
+            {
+                "p": "topic",
+                "vt": "str"
+            }
+        ],
+        "repeat": "",
+        "crontab": "",
+        "once": false,
+        "onceDelay": 0.1,
+        "topic": "",
+        "payload": "0",
+        "payloadType": "num",
+        "x": 130,
+        "y": 940,
+        "wires": [
+            [
+                "f286f0483c254a9f"
+            ]
+        ]
+    }
+]

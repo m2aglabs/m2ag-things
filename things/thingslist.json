@@ -1,0 +1,42 @@
+{
+  "bme280": {
+    "helper": false,
+    "driver": [
+      "adafruit-circuitpython-bme280"
+    ],
+    "info": "https://github.com/m2ag-labs/m2ag-things/wiki/bme280"
+  },
+  "ccs811": {
+    "helper": true,
+    "driver": [
+      "adafruit-circuitpython-ccs811"
+    ],
+    "info": "https://github.com/m2ag-labs/m2ag-things/wiki/ccs811"
+  },
+  "lis3dh": {
+    "helper": true,
+    "driver": [
+      "adafruit-circuitpython-lis3dh"
+    ],
+    "info": "https://github.com/m2ag-labs/m2ag-things/wiki/lis3dh"
+  },
+  "pmsa003i": {
+    "helper": true,
+      "driver": [
+        "adafruit-circuitpython-pm25"
+      ],
+    "info": "https://github.com/m2ag-labs/m2ag-things/wiki/pmsa003i"
+  },
+  "raspi": {
+    "helper": true,
+    "info": "https://github.com/m2ag-labs/m2ag-things/wiki/raspi"
+  },
+  "veml7700": {
+    "helper": false,
+    "driver": [
+      "adafruit-circuitpython-veml7700"
+    ],
+    "info": "https://github.com/m2ag-labs/m2ag-things/wiki/veml7700"
+  }
+}
+

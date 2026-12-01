@@ -1,0 +1,15 @@
+{
+  "service": {
+    "init": {
+      "address": "0x10",
+      "svc": "i2c",
+      "driver": "adafruit_veml7700",
+      "device": "VEML7700",
+      "data": ["light"],
+      "frequency": 3
+    },
+    "attr": {}
+  },
+  "thing": {},
+  "version": "0.2.0"
+}

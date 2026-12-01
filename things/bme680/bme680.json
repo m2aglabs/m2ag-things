@@ -1,0 +1,10 @@
+{
+  "service": {
+    "init": {
+      "name": "bme680"
+    },
+    "offsets": {}
+  },
+  "thing": { },
+  "version": "0.2.0"
+}

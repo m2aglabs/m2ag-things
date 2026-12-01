@@ -1,0 +1,10 @@
+{
+  "service": {
+    "init": {
+      "frequency": 5,
+      "name": "raspi"
+    }
+  },
+  "thing": {},
+  "version": "0.2.0"
+}

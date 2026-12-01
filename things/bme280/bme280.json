@@ -1,0 +1,40 @@
+{
+    "service": {
+        "init": {
+            "name": "bme280",
+            "frequency": 5,
+            "address": "0x76",
+            "svc": "i2c",
+            "driver": "adafruit_bme280.advanced",
+            "device": "Adafruit_BME280_I2C",
+            "data": [
+                "temperature",
+                "relative_humidity",
+                "pressure"
+            ]
+        },
+        "attr": {
+            "sea_level_pressure": "1016.8",
+            "mode": {
+                "adafruit_bme280.advanced": "MODE_NORMAL"
+            },
+            "standby_period": {
+                "adafruit_bme280.advanced": "STANDBY_TC_500"
+            },
+            "iir_filter": {
+                "adafruit_bme280.advanced": "IIR_FILTER_X16"
+            },
+            "overscan_humidity": {
+                "adafruit_bme280.advanced": "OVERSCAN_X1"
+            },
+            "overscan_temperature": {
+                "adafruit_bme280.advanced": "OVERSCAN_X2"
+            }
+        },
+        "offsets": {
+            "temperature": -1.5
+        }
+    },
+    "thing": {},
+    "version": "0.2.0"
+}

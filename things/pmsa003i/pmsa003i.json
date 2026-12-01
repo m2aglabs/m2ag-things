@@ -1,0 +1,18 @@
+{
+    "service": {
+        "init": {
+            "address": "0x12",
+            "svc": "i2c",
+            "driver": "adafruit_pm25.i2c",
+            "device": "PM25_I2C",
+            "data": {
+                "read": []
+            },
+            "frequency": 10,
+            "name": "pmsa003i"
+        },
+        "attr": {}
+    },
+    "thing": {},
+    "version": "0.2.0"
+}

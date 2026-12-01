@@ -1,0 +1,22 @@
+{
+  "service": {
+    "init": {
+      "name": "ccs811",
+      "frequency": 5,
+      "address": "0x5A",
+      "svc": "i2c",
+      "driver": "adafruit_ccs811",
+      "device": "CCS811",
+      "data": [
+        "eco2",
+        "tvoc"
+      ]
+    },
+    "attr": {},
+    "offsets": {
+      "temperature": -1.5
+    }
+  },
+  "thing": {},
+  "version": "0.2.0"
+}
